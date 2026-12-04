@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">JKT Kaffeine Jakarta storefront</title>
+  <desc id="desc">A welcoming neighborhood cafe beneath tropical trees, with a JKT Kaffeine sign and a distant Jakarta skyline.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f5c995"/>
+      <stop offset="1" stop-color="#f8e6c8"/>
+    </linearGradient>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#fff5df"/>
+      <stop offset="1" stop-color="#ead3ae"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="950" cy="145" r="62" fill="#f3a75d"/>
+  <path d="M0 370h1200v210H0z" fill="#d79c68"/>
+  <g fill="#b87953" opacity=".8">
+    <path d="M760 233h70v137h-70zM846 192h96v178h-96zM958 245h62v125h-62zM1034 167h110v203h-110zM1155 228h75v142h-75z"/>
+  </g>
+  <g fill="#f3d9b2" opacity=".8">
+    <path d="M780 256h13v17h-13zm28 0h13v17h-13zm-28 34h13v17h-13zm28 0h13v17h-13zM864 217h15v19h-15zm32 0h15v19h-15zm-32 39h15v19h-15zm32 0h15v19h-15zM1054 193h17v20h-17zm38 0h17v20h-17zm-38 42h17v20h-17zm38 0h17v20h-17z"/>
+  </g>
+  <path d="M0 580h1200v220H0z" fill="#b88961"/>
+  <path d="M0 620h1200v180H0z" fill="#c69a70"/>
+  <g opacity=".95">
+    <path d="M178 340h844v344H178z" fill="url(#wall)"/>
+    <path d="M148 320h904l-49-69H198z" fill="#40534a"/>
+    <path d="M148 320h904v27H148z" fill="#293d36"/>
+    <path d="M205 348h790v52H205z" fill="#d8a46e"/>
+    <rect x="235" y="365" width="730" height="21" rx="10" fill="#f2d4a7"/>
+    <path d="M211 402h778v24H211z" fill="#40534a"/>
+    <rect x="236" y="423" width="306" height="208" fill="#91aa9a"/>
+    <rect x="556" y="423" width="408" height="208" fill="#f4dfbb"/>
+    <path d="M236 520h306v111H236z" fill="#537365"/>
+    <path d="M556 493h408v138H556z" fill="#d49b69"/>
+    <path d="M254 440h270v72H254z" fill="#f3d8ad"/>
+    <path d="M566 439h386v44H566z" fill="#fff1d2"/>
+    <text x="759" y="470" fill="#40534a" font-family="Georgia,serif" font-size="29" font-weight="bold" text-anchor="middle" letter-spacing="3">JKT KAFFEINE</text>
+    <path d="M575 609h356v-93H575z" fill="#f4e3c6"/>
+    <path d="M575 609h356v17H575z" fill="#40534a"/>
+    <path d="M605 625v58m297-58v58" stroke="#40534a" stroke-width="12"/>
+    <path d="M647 548c20-27 53-27 73 0m-37-23v57" fill="none" stroke="#73927d" stroke-width="8" stroke-linecap="round"/>
+    <path d="M724 603h67m-51-23h36v23" fill="none" stroke="#bd8252" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g fill="#3c654b">
+    <path d="M105 452c-60-45-57-99-11-132 40 33 49 81 11 132zm-44 66c-64-30-76-82-38-124 47 23 68 67 38 124zm987-38c-32-54-16-101 33-119 34 44 26 91-33 119zm44 75c-22-62 4-104 55-110 25 51 9 95-55 110z"/>
+  </g>
+  <g fill="#557d58">
+    <path d="M85 475c-19-78 12-123 68-126 22 61-1 109-68 126zm-8 71c-3-69 36-104 89-92 9 57-23 96-89 92zm1060-84c-3-73 34-111 89-99 10 60-22 101-89 99zm-8 86c8-71 52-101 102-82-1 59-39 91-102 82z"/>
+  </g>
+  <g stroke="#71543e" stroke-width="10" fill="none">
+    <path d="M107 800V425m1102 375V415"/>
+  </g>
+  <path d="M0 713c194-32 365-22 554 0s426 23 646-4v91H0z" fill="#a97750" opacity=".65"/>
+  <g fill="#f4ddb5">
+    <circle cx="101" cy="727" r="5"/><circle cx="154" cy="750" r="4"/><circle cx="1096" cy="730" r="5"/><circle cx="1041" cy="759" r="4"/>
+  </g>
+</svg>

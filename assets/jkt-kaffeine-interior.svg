@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Inside JKT Kaffeine</title>
+  <desc id="desc">A warm cafe interior with pendant lights, a coffee counter, leafy plants, and a window looking toward Jakarta.</desc>
+  <defs>
+    <linearGradient id="room" x2="0" y2="1">
+      <stop stop-color="#f4dfbd"/>
+      <stop offset="1" stop-color="#d8b48a"/>
+    </linearGradient>
+    <linearGradient id="window" x2="0" y2="1">
+      <stop stop-color="#b6c8b7"/>
+      <stop offset="1" stop-color="#78927d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#room)"/>
+  <path d="M0 0h1200v96H0z" fill="#40534a"/>
+  <path d="M0 96h1200v18H0z" fill="#293d36"/>
+  <path d="M0 640h1200v160H0z" fill="#9d7050"/>
+  <path d="M0 668h1200v16H0z" fill="#b78a63"/>
+  <g opacity=".9">
+    <rect x="96" y="154" width="391" height="350" rx="5" fill="#40534a"/>
+    <rect x="116" y="174" width="351" height="310" fill="url(#window)"/>
+    <path d="M116 374h351v110H116z" fill="#c9aa80"/>
+    <g fill="#e9d4af">
+      <path d="M143 283h47v91h-47zM200 243h63v131h-63zM277 302h49v72h-49zM340 220h75v154h-75z"/>
+    </g>
+    <path d="M291 174h12v310h-12zM116 331h351v12H116z" fill="#40534a"/>
+    <path d="M116 421h351v63H116z" fill="#7e8d70"/>
+  </g>
+  <g>
+    <path d="M604 286h489v64H604z" fill="#40534a"/>
+    <path d="M640 350h416v223H640z" fill="#c48b5d"/>
+    <path d="M612 564h476v38H612z" fill="#293d36"/>
+    <path d="M674 391h114v108H674z" fill="#f0d7ae"/>
+    <path d="M810 391h204v108H810z" fill="#617b68"/>
+    <path d="M688 413h86v13h-86zm0 28h68v9h-68" fill="#9b6946"/>
+    <path d="M842 420h138v12H842zm0 27h112v10H842" fill="#f0d7ae"/>
+    <rect x="819" y="507" width="194" height="44" rx="5" fill="#40534a"/>
+    <circle cx="860" cy="529" r="13" fill="#dba76d"/>
+    <path d="M884 517h104v24H884z" fill="#dba76d"/>
+    <path d="M670 602v78m386-78v78" stroke="#40534a" stroke-width="15"/>
+  </g>
+  <g fill="#3a6048">
+    <path d="M538 603c-55-39-55-83-13-112 41 28 51 67 13 112zm-30-24c-61-6-88-43-68-92 48 2 80 34 68 92zm56-25c-12-58 17-92 66-86 12 48-10 82-66 86z"/>
+    <path d="M1101 630c-48-36-48-75-11-100 38 25 46 59 11 100zm-26-23c-53-5-76-37-58-80 42 2 70 30 58 80z"/>
+  </g>
+  <g stroke="#71543e" stroke-width="11" fill="none">
+    <path d="M536 800V574m579 226V601"/>
+  </g>
+  <g>
+    <path d="M680 95v99" stroke="#66513d" stroke-width="7"/>
+    <path d="M626 194h108l-19 60h-70z" fill="#d69c5f"/>
+    <path d="M854 95v68" stroke="#66513d" stroke-width="7"/>
+    <path d="M805 163h98l-17 52h-64z" fill="#d69c5f"/>
+    <circle cx="680" cy="271" r="42" fill="#f4d293" opacity=".18"/>
+    <circle cx="854" cy="231" r="35" fill="#f4d293" opacity=".2"/>
+  </g>
+  <path d="M0 698c210-20 369-17 561 0s434 15 639-2v104H0z" fill="#855c42" opacity=".48"/>
+  <text x="842" y="327" fill="#fff1d2" font-family="Georgia,serif" font-size="21" text-anchor="middle" letter-spacing="2">GOOD COFFEE, GOOD COMPANY</text>
+</svg>

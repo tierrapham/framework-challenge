@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Coffee and pastry at JKT Kaffeine</title>
+  <desc id="desc">A top-down illustration of a latte with leaf art, a flaky croissant, and coffee beans on a warm cafe table.</desc>
+  <defs>
+    <linearGradient id="table" x2="1" y2="1">
+      <stop stop-color="#c88e60"/>
+      <stop offset="1" stop-color="#9d6747"/>
+    </linearGradient>
+    <radialGradient id="cup" cx=".35" cy=".28">
+      <stop stop-color="#fff7e6"/>
+      <stop offset="1" stop-color="#e8d5b8"/>
+    </radialGradient>
+    <linearGradient id="coffee" x2="0" y2="1">
+      <stop stop-color="#9a5735"/>
+      <stop offset="1" stop-color="#633a2c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#table)"/>
+  <path d="M0 114c226-38 417 37 632 3s358-65 568-4M0 684c245-46 438 29 659 0s365-61 541-19" fill="none" stroke="#d7a676" stroke-width="14" opacity=".42"/>
+  <path d="M0 256c189-37 374 34 560 6s421-54 640-8M0 531c201-35 385 38 582 8s406-48 618-4" fill="none" stroke="#80543d" stroke-width="8" opacity=".28"/>
+  <g transform="rotate(-12 398 402)">
+    <circle cx="398" cy="402" r="249" fill="#e8d8bd"/>
+    <circle cx="398" cy="402" r="216" fill="url(#cup)"/>
+    <circle cx="398" cy="402" r="183" fill="url(#coffee)"/>
+    <circle cx="398" cy="402" r="163" fill="#9e6849" opacity=".42"/>
+    <path d="M398 519c-72-60-94-138-59-210 30 45 45 84 47 120 4-64 31-115 82-153 15 94-7 171-70 236 37-45 75-62 112-50-25 46-64 67-112 57z" fill="#f3dfb9"/>
+    <path d="M401 489c-2-75 10-136 49-194m-50 150c-22-33-46-55-74-68m66 104c29-37 55-58 91-67" fill="none" stroke="#d8bd91" stroke-width="8" stroke-linecap="round"/>
+    <path d="M611 349c64-22 111 15 104 70-6 44-44 72-101 64" fill="none" stroke="#e8d8bd" stroke-width="29"/>
+  </g>
+  <g transform="rotate(13 846 430)">
+    <path d="M701 428c-3-130 68-203 167-193 91 9 140 86 122 188-18 105-85 157-172 138-68-15-113-55-117-133z" fill="#a65c31"/>
+    <path d="M718 431c18-74 55-122 110-148-25 47-31 93-17 135 14-50 45-86 92-108-17 51-18 99-2 143 21-40 50-66 87-76 5 82-36 145-105 162-75 18-145-21-165-108z" fill="#d9904e"/>
+    <path d="M766 348c-11 38-9 73 7 104m87-166c-20 46-23 91-9 131m93-95c-17 38-20 76-10 113" fill="none" stroke="#f1bc72" stroke-width="13" stroke-linecap="round"/>
+    <path d="M756 471c39 42 84 57 133 45m-162-83c48 35 96 48 145 38" fill="none" stroke="#b66d39" stroke-width="8" opacity=".8"/>
+  </g>
+  <g fill="#523528">
+    <g transform="rotate(22 991 180)"><ellipse cx="991" cy="180" rx="24" ry="38"/><path d="M976 150c19 21 24 43 23 61" fill="none" stroke="#d29a64" stroke-width="5"/></g>
+    <g transform="rotate(-31 918 259)"><ellipse cx="918" cy="259" rx="22" ry="35"/><path d="M906 232c18 20 21 39 19 56" fill="none" stroke="#d29a64" stroke-width="5"/></g>
+    <g transform="rotate(48 1052 280)"><ellipse cx="1052" cy="280" rx="22" ry="35"/><path d="M1040 253c18 20 21 39 19 56" fill="none" stroke="#d29a64" stroke-width="5"/></g>
+    <g transform="rotate(-18 619 644)"><ellipse cx="619" cy="644" rx="22" ry="35"/><path d="M607 617c18 20 21 39 19 56" fill="none" stroke="#d29a64" stroke-width="5"/></g>
+    <g transform="rotate(32 693 692)"><ellipse cx="693" cy="692" rx="22" ry="35"/><path d="M681 665c18 20 21 39 19 56" fill="none" stroke="#d29a64" stroke-width="5"/></g>
+    <g transform="rotate(-43 170 204)"><ellipse cx="170" cy="204" rx="20" ry="32"/><path d="M159 179c16 18 19 36 17 51" fill="none" stroke="#d29a64" stroke-width="5"/></g>
+  </g>
+  <g fill="#f5e3c1" opacity=".82">
+    <circle cx="100" cy="538" r="5"/><circle cx="111" cy="565" r="4"/><circle cx="1050" cy="557" r="5"/><circle cx="1080" cy="579" r="4"/><circle cx="571" cy="155" r="4"/>
+  </g>
+  <text x="105" y="739" fill="#fff0d3" font-family="Georgia,serif" font-size="25" letter-spacing="4">A LITTLE PAUSE, A LOT OF FLAVOR</text>
+</svg>
